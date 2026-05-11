@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <span class="nav-logo">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="1" y="1" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                    <rect x="13" y="1" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                    <rect x="1" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                    <rect x="13" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+                TicTacToe
+            </span>
+        </div>
+    </nav>
+
+    <main class="gameContainer">
+        <!-- Board -->
+        <div class="board-section">
+            <div class="board-wrapper">
+                <div class="line" id="line"></div>
+                <div class="container">
+                    <div class="box"><span class="boxtext"></span><span class="ghost"></span></div>
+                    <div class="box"><span class="boxtext"></span><span class="ghost"></span></div>
+                    <div class="box"><span class="boxtext"></span><span class="ghost"></span></div>
+                    <div class="box"><span class="boxtext"></span><span class="ghost"></span></div>
+                    <div class="box"><span class="boxtext"></span><span class="ghost"></span></div>
+                    <div class="box"><span class="boxtext"></span><span class="ghost"></span></div>
+                    <div class="box"><span class="boxtext"></span><span class="ghost"></span></div>
+                    <div class="box"><span class="boxtext"></span><span class="ghost"></span></div>
+                    <div class="box"><span class="boxtext"></span><span class="ghost"></span></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Info Panel -->
+        <div class="gameInfo">
+            <h1>Tic-Tac-Toe</h1>
+            <p class="subtitle">Two players · Classic mode</p>
+
+            <!-- Scoreboard -->
+            <div class="scoreboard">
+                <div class="score-card score-x">
+                    <div class="score-label">Player X</div>
+                    <div class="score-value" id="score-x">0</div>
+                </div>
+                <div class="score-sep">vs</div>
+                <div class="score-card score-o">
+                    <div class="score-label">Player O</div>
+                    <div class="score-value" id="score-o">0</div>
+                </div>
+            </div>
+
+            <!-- Status -->
+            <div class="status-wrap">
+                <div class="status-pill">
+                    <span class="turn-dot" id="turn-dot"></span>
+                    <span class="info" id="info-text">Turn for X</span>
+                </div>
+            </div>
+
+            <!-- Actions -->
+            <div class="actions">
+                <button id="reset" class="btn-secondary">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"></polyline><path d="M3.51 15a9 9 0 1 0 .49-3.51"></path></svg>
+                    Reset round
+                </button>
+                <button id="newgame" class="btn-primary">
+                    New game
+                </button>
+            </div>
+
+            <!-- Win image -->
+            <div class="imgbox">
+                <img src="giphy.webp" alt="Winning celebration">
+                <p class="win-label" id="win-label"></p>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
